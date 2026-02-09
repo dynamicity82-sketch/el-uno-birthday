@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday Ajayi Inioluwa Dorcas!</title>
+    <style>
+        body {
+            background-color: #ffcccb;
+            text-align: center;
+            font-family: Arial, sans-serif;
+            position: relative;
+            overflow: hidden;
+        }
+        h1 {
+            color: #ff007f;
+            margin-top: 50px;
+        }
+        .message {
+            color: #333;
+            margin: 20px;
+            font-size: 24px;
+            max-width: 800px;
+            margin: auto;
+        }
+        .heart {
+            position: absolute;
+            top: 0;
+            color: #ff007f;
+            font-size: 24px;
+        }
+        @keyframes fall {
+            0% { transform: translateY(0); }
+            100% { transform: translateY(100vh); }
+        }
+    </style>
+</head>
+<body>
+    <h1>Happy Birthday Ajayi Inioluwa Dorcas!</h1>
+    <div class="message">
+        your smile is the most beautiful thing after your face, and i am happy to have them been able to pull them both to myself. happy birthday to you, my girl. love always.
+    </div>
+    <script>
+        let numHearts = 30;
+        for (let i = 0; i < numHearts; i++) {
+            let heart = document.createElement('div');
+            heart.classList.add('heart');
+            heart.innerHTML = '❤️';
+            heart.style.left = Math.random() * 100 + 'vw';
+            heart.style.animationDuration = (Math.random() * 3 + 2) + 's';
+            heart.style.fontSize = Math.random() * 10 + 12 + 'px';
+            document.body.appendChild(heart);
+            heart.animate([{ transform: 'translateY(0)' }, { transform: 'translateY(100vh)' }], {
+                duration: Math.random() * 3000 + 2000,
+                easing: 'linear',
+                fill: 'forwards'
+            });
+        }
+    </script>
+</body>
+</html>
